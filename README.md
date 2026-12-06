@@ -29,6 +29,17 @@ Estou direcionando minha carreira para tecnologia, com foco em desenvolvimento d
 | [Automações Python](https://github.com/BruMB25/Automacoes_Python) | Coleção de scripts de RPA, processamento de planilhas, extração de JSON e validação de dados. | Python, pandas, openpyxl, PyAutoGUI |
 | [Sistema de Barbearia](https://github.com/BruMB25/APS-Barbearia-Java-MySQL) | Sistema acadêmico em equipe para clientes, serviços e agendamentos, com persistência em banco de dados e arquitetura MVC/DAO. | Java, Swing, JDBC, MySQL |
 
+## Laboratórios em desenvolvimento
+
+Protótipos de estudo com dados fictícios, organizados em [Portfolio Labs](https://github.com/BruMB25/Automacoes_Python/tree/main/portfolio-labs).
+
+| Laboratório | Foco |
+| --- | --- |
+| [Logistics Control Tower](https://github.com/BruMB25/Automacoes_Python/tree/main/portfolio-labs/logistics-control-tower) | Auditoria de expedição e qualidade de dados |
+| [AI Agents](https://github.com/BruMB25/Automacoes_Python/tree/main/portfolio-labs/ai-agents) | Triagem de ocorrências e IA local opcional |
+| [SQL Projects](https://github.com/BruMB25/Automacoes_Python/tree/main/portfolio-labs/sql-projects) | Modelagem relacional e consultas analíticas |
+| [Data Analytics](https://github.com/BruMB25/Automacoes_Python/tree/main/portfolio-labs/data-analytics) | Indicadores e dashboard HTML |
+
 ## Atualmente estudando
 
 - Python e SQL aplicados à automação e à análise de dados.
