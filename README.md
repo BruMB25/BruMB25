@@ -1,26 +1,46 @@
-# Olá! 👋 Sou o Bruno
+# Bruno Milani Barreto
 
-Sou estudante de **Ciências da Computação** e atuo na área de tecnologia, com forte interesse em **desenvolvimento de software e análise de dados**.
+**Ciência da Computação | Python, SQL e automação de processos**
 
-### 💻 Tecnologias e Ferramentas
-<div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-</div>
+Sou estudante de Ciência da Computação e técnico em Mecatrônica. Tenho experiência profissional com processos logísticos, análise de dados e automação de tarefas operacionais.
 
-### 🚀 O que estou fazendo agora
-- 🔭 Desenvolvendo projetos práticos em **Python** e **Java**.
-- 🌱 Aprimorando meus conhecimentos em **SQL e dados**.
-- ⚙️ Criando **automações** para resolver problemas reais.
+Estou direcionando minha carreira para tecnologia, com foco em desenvolvimento de software, automação/RPA e soluções orientadas a dados.
 
-### 📚 Formação
-- 🎓 Ciência da Computação
-- 🤖 Técnico em Mecatrônica
+## Tecnologias e ferramentas
 
-### 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-milani-barreto)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brunomilanibarreto@gmail.com)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+| Área | Ferramentas e conhecimentos |
+| --- | --- |
+| Desenvolvimento | Python, Java, Git |
+| Dados | SQL, MySQL, pandas, Excel, Power BI |
+| Automação | RPA, PyAutoGUI, openpyxl |
+| Engenharia de software | MVC, DAO, JDBC, validação de dados |
+
+## Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Automações Python](https://github.com/BruMB25/Automacoes_Python) | Coleção de scripts de RPA, processamento de planilhas, extração de JSON e validação de dados. | Python, pandas, openpyxl, PyAutoGUI |
+| [Sistema de Barbearia](https://github.com/BruMB25/APS-Barbearia-Java-MySQL) | Sistema acadêmico em equipe para clientes, serviços e agendamentos, com persistência em banco de dados e arquitetura MVC/DAO. | Java, Swing, JDBC, MySQL |
+
+## Atualmente estudando
+
+- Python e SQL aplicados à automação e à análise de dados.
+- RPA, integração de sistemas e boas práticas de desenvolvimento.
+- Inteligência artificial e agentes aplicados à automação de processos.
+
+## Formação
+
+- Ciência da Computação — graduação em andamento.
+- Técnico em Mecatrônica — concluído.
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-milani-barreto)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:brunomilanibarreto@gmail.com)
